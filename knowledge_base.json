@@ -1,0 +1,20 @@
+
+{
+  "restaurant_name": "AL TAWAKKAL FOOD HUB",
+  "address": "North Nazimabad, Karachi, Pakistan",
+  "phone": "03001234567",
+  "opening_hours": "12 PM to 11 PM",
+  "menu": [
+    {"name": "Zinger Burger", "price": 650},
+    {"name": "Chicken Pizza", "price": 1200},
+    {"name": "French Fries", "price": 300},
+    {"name": "Chicken Biryani", "price": 450},
+    {"name": "Cold Drink", "price": 100}
+  ],
+  "services": [
+    "Food ordering",
+    "Table reservations",
+    "Customer complaints"
+  ],
+  "reservation_policy": "Customers must provide their name, date, time and number of guests to reserve a table."
+}
